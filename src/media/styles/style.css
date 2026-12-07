@@ -1,72 +1,129 @@
 /* CSS */
-header{
-    background-color: black;
-    color: white;
-    padding: 10px;
+header {
+	background-color: black;
+	color: white;
+	padding: 10px;
 }
 body {
-    color: black;
-    font-family: "Space Mono", sans-serif;
-    margin: 0;
+	color: black;
+	font-family: "Space Mono", sans-serif;
+	margin: 0;
 }
 footer {
-    background-color: black;
-    color: white;
-    text-align: left;
-    padding: 10px;
+	background-color: black;
+	color: white;
+	text-align: left;
+	padding: 10px;
 }
 
 ul {
-    list-style: none;
+	list-style: none;
 }
 
 /* PARTIE DU HEADER */
 /* Changer la couleur des liens */
 .header-nav a {
-    text-decoration: none;
-    background-color: white;
-    color: black;
-    padding: 10px;
-    font-weight: bold;
+	text-decoration: none;
+	background-color: white;
+	color: black;
+	padding: 10px;
+	font-weight: bold;
 }
 
 /* Préciser les style des liens et des listes dans le header */
-.header-nav ul{
-    display: flex;
-    justify-content: space-around;
-    align-items: center;
+.header-nav ul {
+	display: flex;
+	justify-content: space-around;
+	align-items: center;
 }
 .item-header-nav {
-    text-align: center;
-    padding: 20px;
+	text-align: center;
+	padding: 20px;
 }
 
 #home {
-    background-color: black;
-    border: 0px;
-    color: white;
-    padding: 10px;
-    font-size: 30px;
-    font-weight: lighter;
+	background-color: black;
+	border: 0px;
+	color: white;
+	padding: 10px;
+	font-size: 30px;
+	font-weight: lighter;
 }
-
 
 /* PARTIE POUR LE FOOTER */
 /* Préciser les styles des liens et des listes dans les header */
 .footer-nav {
-    display: flex;
-    flex-direction: row;
-    justify-content: space-around;
-    align-items: center;
+	display: flex;
+	flex-direction: row;
+	justify-content: space-around;
+	align-items: center;
 }
 
-.footer-nav li{
-    text-align: left;
-    padding: 10px;
+.footer-nav li {
+	text-align: left;
+	padding: 10px;
 }
 
 .footer-nav a {
-    color: white;
-    padding: 10px;
+	color: white;
+	padding: 10px;
 }
+
+#top {
+	color: white;
+	padding: 10px;
+	border-radius: 40%;
+	bottom: 10px;
+	right: 10px;
+}
+
 /* PARTIE POUR LE MAIN */
+/* Partie d'image de titre et texte de titre */
+.main-titre {
+	position: relative;
+	text-align: left;
+	color: white;
+}
+.main-titre-content {
+	background-color: black;
+	position: absolute;
+	bottom: 50%;
+	top: 50%;
+	left: 20px;
+}
+.main-titre-content h1 {
+	font-size: 70px;
+}
+.main-titre-content p {
+	font-size: 20px;
+	margin-bottom: 20px;
+}
+.main-titre img {
+	width: 100%;
+	height: 500px;
+	object-fit: cover;
+}
+/* Corp principale de la page */
+.corpindex-items {
+	display: flex;
+	flex-direction: column;
+	justify-content: center;
+	align-items: center;
+}
+.ambition-content-text h2 {
+	font-size: 30px;	
+}
+.bouton-produits a{
+	color:	black;
+	border: 3px solid black;
+	text-decoration: none;
+	padding: 10px;
+	font-weight: bold;
+}
+.bouton-contact a{
+	color:	black;
+	border: 3px solid black;
+	text-decoration: none;
+	padding: 10px;
+	font-weight: bold;
+}

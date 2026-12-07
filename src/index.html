@@ -11,25 +11,30 @@
 		<header>
 			<div class="header-nav">
 				<ul>
-					<li class="item-header-nav"><a  id="home" href=".">🏠︎</a></li>
+					<li class="item-header-nav"><a id="home" href=".">🏠︎</a></li>
 					<li class="item-header-nav"><a href="auteur.html">Auteur</a></li>
 					<img
 						src="media/images/LogoAgroCorp.png"
 						alt="logo de l'entreprise"
 						width="100"
 					/>
-					<li class="item-header-nav"><a href="produits.html">Nos Produits</a></li>
+					<li class="item-header-nav">
+						<a href="produits.html">Nos Produits</a>
+					</li>
 					<li class="item-header-nav"><a href="contact.html">Contact</a></li>
 				</ul>
 			</div>
 		</header>
+		<!-- Partie main de la page -->
 		<main>
-			<div class="titre">
-				<h1>AgroCorp.</h1>
-				<p>
-					Nous faisons possible l'avenir en mettant la super intelligence à
-					votre portée.
-				</p>
+			<div class="main-titre">
+				<div class="main-titre-content">
+					<h1>AgroCorp.</h1>
+					<p>
+						Nous faisons possible l'avenir en mettant la l'intelligence
+						artificielle à votre portée.
+					</p>
+				</div>
 				<img
 					src="media/images/tracteur-ia.jpg"
 					alt="Image de fond"
@@ -37,19 +42,46 @@
 				/>
 			</div>
 			<div class="corpindex">
-				<img
-					src="media/images/artificial-intelligence-in-agriculture.jpg"
-					alt="Image intelligence artificielle"
-					width="500"
-				/>
-				<h2>Notre Ambition</h2>
-				<p>
-					Lorem ipsum dolor sit amet, consectetur adipiscing elit. Ut a
-					facilisis tortor. Nulla tincidunt porttitor nisl at venenatis. Sed
-					mattis molestie dignissim.
-				</p>
-				<div class="bouton-produits">
-					<a href="produits.html">Nos Produits</a>
+				<div class="corpindex-items">
+					<div class="ambition-index">
+						<img
+							src="media/images/artificial-intelligence-in-agriculture.jpg"
+							alt="Image intelligence artificielle"
+							width="500"
+						/>
+						<div class="ambition-index-content">
+							<div class="ambition-content-text">
+								<h2>Notre ambition</h2>
+								<p>
+									Lorem ipsum dolor sit amet, consectetur adipiscing elit. Ut a
+									facilisis tortor. Nulla tincidunt porttitor nisl at venenatis.
+									Sed mattis molestie dignissim.
+								</p>
+							</div>
+							<div class="bouton-produits">
+								<a href="produits.html">Nos Produits</a>
+							</div>
+						</div>
+					</div>
+					<div class="ai-index">
+						<div class="ai-index-content">
+							<h2>Pourquoi l'IA ?</h2>
+							<p>
+								Lorem ipsum dolor sit amet, consectetur adipiscing elit. Ut a
+								facilisis tortor. Nulla tincidunt porttitor nisl at venenatis.
+								Sed mattis molestie dignissim.
+							</p>
+							<div class="bouton-contact">
+								<a href="contact.html">Contactez-nous</a>
+							</div>
+						</div>
+
+						<img
+							src="media\images\AI.png"
+							alt="Image intelligence artificielle"
+							width="500"
+						/>
+					</div>
 				</div>
 			</div>
 		</main>
@@ -64,7 +96,8 @@
 					<li><a href="contact.html">Contactez-nous</a></li>
 					<li><a href="auteur.html">Auteur</a></li>
 				</ul>
-				<span><a href="#">Remonter en haut de la page</a></span>
+				<span><a id="top" href="#">Remonter en haut de la page ↑</a></span>
+			</div>
 		</footer>
 	</body>
 </html>
