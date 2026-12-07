@@ -104,11 +104,24 @@ ul {
 	object-fit: cover;
 }
 /* Corp principale de la page */
+.corpindex {
+	margin: 20px;
+}
 .corpindex-items {
 	display: flex;
 	flex-direction: column;
 	justify-content: center;
 	align-items: center;
+}
+.ambition-index {
+	display: flex;
+	flex-direction: row;
+	justify-content: space-around;
+	align-items: center;
+	gap: 20px;
+}
+.ambition-content-text {
+	text-align: right;
 }
 .ambition-content-text h2 {
 	font-size: 30px;	
