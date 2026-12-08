@@ -42,12 +42,18 @@ ul {
 }
 
 #home {
+	display: inline-block;
 	background-color: black;
 	border: 0px;
 	color: white;
 	padding: 10px;
 	font-size: 30px;
 	font-weight: lighter;
+}
+#home img {
+	display: block;
+	height: 50px;
+	width: auto;
 }
 
 /* PARTIE POUR LE FOOTER */
@@ -105,38 +111,127 @@ ul {
 }
 /* Corp principale de la page */
 .corpindex {
-	margin: 20px;
+	margin: 40px 20px;
+}
+.corpindex-items img {
+	border-radius: 4px;
 }
 .corpindex-items {
 	display: flex;
 	flex-direction: column;
 	justify-content: center;
 	align-items: center;
+	gap: 40px;
+	max-width: 1000px;
+	margin: 0 auto;
 }
-.ambition-index {
+.ambition-index,
+.ai-index {
 	display: flex;
 	flex-direction: row;
-	justify-content: space-around;
+	justify-content: center;
 	align-items: center;
-	gap: 20px;
+	gap: 40px;
+	width: 100%;
+}
+.ambition-index-content {
+	display: flex;
+	flex-direction: column;
+	align-items: flex-end;
+	gap: 15px;
 }
 .ambition-content-text {
 	text-align: right;
 }
-.ambition-content-text h2 {
-	font-size: 30px;	
+.ai-index-content {
+	display: flex;
+	flex-direction: column;
+	align-items: flex-start;
+	gap: 15px;
+	text-align: left;
 }
-.bouton-produits a{
-	color:	black;
+.ambition-content-text h2,
+.ai-index-content h2 {
+	font-size: 30px;
+}
+.bouton-produits a,
+.bouton-contact a {
+	display: inline-block;
+	color: black;
 	border: 3px solid black;
 	text-decoration: none;
 	padding: 10px;
 	font-weight: bold;
 }
-.bouton-contact a{
-	color:	black;
-	border: 3px solid black;
-	text-decoration: none;
-	padding: 10px;
+
+.titre-auteur,
+.titre-produit {
+	text-align: left;
+	padding-left: 30px;
+}
+
+.titre-auteur h1,
+.titre-produit h1 {
+	font-size: 2.5rem;
+}
+
+.auteur {
+	text-align: center;
+}
+
+.auteur p {
+	max-width: 700px;
+	margin: 1em auto;
+}
+
+.auteur img {
+	border-radius: 4px;
+}
+
+.produits {
+	display: flex;
+	gap: 24px;
+	max-width: 1200px;
+	margin: 0 auto;
+	padding: 0 24px;
+}
+
+.item-produit {
+	display: flex;
+	flex-direction: column;
+	padding: 20px;
+	border-radius: 8px;
+}
+
+.item-produit img {
+	width: 100%;
+	height: 220px;
+	object-fit: cover;
+	border-radius: 4px;
+}
+
+.item-produit h2 {
+	font-size: 1.25rem;
+}
+
+.bouton-commande {
+	margin-top: auto;
+	padding-top: 12px;
+}
+
+.bouton-commande a {
+	display: block;
+	padding: 12px;
+	border: 2px solid black;
+	color: black;
 	font-weight: bold;
+	text-align: center;
+	text-decoration: none;
+}
+
+.description {
+	max-width: 800px;
+	margin: 56px auto;
+	padding: 0 24px;
+	text-align: center;
 }
