@@ -10,7 +10,11 @@
 		<header>
 			<div class="header-nav">
 				<ul>
-					<li class="item-header-nav"><a id="home" href="."><img src="media\images\home-menu.png" alt="menu button"></a></li>
+					<li class="item-header-nav">
+						<a id="home" href="."
+							><img src="media\images\home-menu.png" alt="menu button"
+						/></a>
+					</li>
 					<li class="item-header-nav"><a href="auteur.html">Auteur</a></li>
 					<img
 						src="media/images/LogoAgroCorp.png"
@@ -25,9 +29,7 @@
 			</div>
 		</header>
 		<main>
-			<div class="titre-contact">
-				<h1>Contactez-nous</h1>
-			</div>
+			<h1>Contactez-nous</h1>
 			<div class="formulaire-contact">
 				<form>
 					<div>
@@ -46,13 +48,15 @@
 						<label for="address">Adresse</label> <br />
 						<input type="text" id="address" />
 					</div>
-					<div>
-						<label for="npa">NPA</label> <br />
-						<input type="text" id="npa" />
-					</div>
-					<div>
-						<label for="locality">Localité</label> <br />
-						<input type="text" id="locality" />
+					<div class="address">
+						<div>
+							<label for="npa">NPA</label> <br />
+							<input type="text" id="npa" />
+						</div>
+						<div>
+							<label for="locality">Localité</label> <br />
+							<input type="text" id="locality" />
+						</div>
 					</div>
 					<div>
 						<label for="message">Votre message</label> <br />

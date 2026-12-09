@@ -23,11 +23,22 @@ ul {
 /* PARTIE DU HEADER */
 /* Changer la couleur des liens */
 .header-nav a {
+	border-radius: 4px;
 	text-decoration: none;
+	background-color: black;
+	border: 2px solid white;
+	color: white;
+	padding: 0.5rem 1rem;
+	font-weight: bold;
+}
+
+.header-nav a:hover{
 	background-color: white;
 	color: black;
-	padding: 10px;
-	font-weight: bold;
+	border: 2px solid black;
+}
+.header-nav #home:hover{
+	transform: scale(1.10);
 }
 
 /* Préciser les style des liens et des listes dans le header */
@@ -73,6 +84,7 @@ ul {
 .footer-nav a {
 	color: white;
 	padding: 10px;
+	text-decoration: none;
 }
 
 #top {
@@ -83,85 +95,104 @@ ul {
 	right: 10px;
 }
 
+#top:hover,
+.footer-nav a:hover{
+	color: lightblue;
+	text-decoration: underline;
+}
+
+
 /* PARTIE POUR LE MAIN */
 /* Partie d'image de titre et texte de titre */
-.main-titre {
+.titre {
 	position: relative;
 	text-align: left;
 	color: white;
 }
-.main-titre-content {
+.titre-content {
 	background-color: black;
 	position: absolute;
 	bottom: 50%;
 	top: 50%;
 	left: 20px;
 }
-.main-titre-content h1 {
+.titre-content h1 {
 	font-size: 70px;
 }
-.main-titre-content p {
+.titre-content p {
 	font-size: 20px;
 	margin-bottom: 20px;
 }
-.main-titre img {
+.titre img {
 	width: 100%;
 	height: 500px;
 	object-fit: cover;
 }
+
+
 /* Corp principale de la page */
-.corpindex {
-	margin: 40px 20px;
-}
-.corpindex-items img {
-	border-radius: 4px;
-}
-.corpindex-items {
+main {
+	margin-top: 40px;
+	margin-bottom: 40px;
 	display: flex;
 	flex-direction: column;
 	justify-content: center;
 	align-items: center;
 	gap: 40px;
-	max-width: 1000px;
-	margin: 0 auto;
 }
-.ambition-index,
-.ai-index {
+main img {
+	border-radius: 8px;
+}
+
+.section1,
+.section2 {
 	display: flex;
-	flex-direction: row;
-	justify-content: center;
-	align-items: center;
+	background-color: lightgray;
+	border-radius: 8px;
+	padding: 20px;
 	gap: 40px;
-	width: 100%;
+	align-items: center;
 }
-.ambition-index-content {
-	display: flex;
-	flex-direction: column;
-	align-items: flex-end;
-	gap: 15px;
-}
-.ambition-content-text {
-	text-align: right;
-}
-.ai-index-content {
-	display: flex;
-	flex-direction: column;
-	align-items: flex-start;
-	gap: 15px;
-	text-align: left;
-}
-.ambition-content-text h2,
-.ai-index-content h2 {
+
+.section1 .text h2,
+.section2 .text h2 {
 	font-size: 30px;
 }
+
+.section1 .text,
+.section2 .text {
+	max-width: 600px;
+	min-width: 300px;
+}
+
+.section1 .ambition{
+	padding-right: 30px;
+	text-align: right;
+}
+
+.section2 .ai-content{
+	padding-left: 30px;
+	text-align: left;
+}
+
+.bouton-contact a,
 .bouton-produits a,
 .bouton-contact a {
 	display: inline-block;
+	background-color: white;
 	color: black;
 	border: 3px solid black;
 	text-decoration: none;
 	padding: 10px;
 	font-weight: bold;
+	border-radius: 4px;
+}
+
+.bouton-commande a:hover,
+.bouton-contact a:hover,
+.bouton-produits a:hover {
+	background-color: black;
+	color: white;
 }
 
 .titre-auteur,
@@ -176,12 +207,14 @@ ul {
 }
 
 .auteur {
-	text-align: center;
+	display: flex;
+	flex-direction: column;
+	align-items: center;
+	gap: 20px;
 }
 
 .auteur p {
-	max-width: 700px;
-	margin: 1em auto;
+	max-width: 400px;
 }
 
 .auteur img {
@@ -193,7 +226,7 @@ ul {
 	gap: 24px;
 	max-width: 1200px;
 	margin: 0 auto;
-	padding: 0 24px;
+	padding: 0 24px;	
 }
 
 .item-produit {
@@ -201,6 +234,7 @@ ul {
 	flex-direction: column;
 	padding: 20px;
 	border-radius: 8px;
+	background-color: lightgray;
 }
 
 .item-produit img {
@@ -208,6 +242,10 @@ ul {
 	height: 220px;
 	object-fit: cover;
 	border-radius: 4px;
+}
+
+.item-produit img:hover {
+	transform: scale(1.05);
 }
 
 .item-produit h2 {
@@ -223,10 +261,12 @@ ul {
 	display: block;
 	padding: 12px;
 	border: 2px solid black;
+	border-radius: 4px;
 	color: black;
 	font-weight: bold;
 	text-align: center;
 	text-decoration: none;
+	background-color: white;
 }
 
 .description {
@@ -234,4 +274,20 @@ ul {
 	margin: 56px auto;
 	padding: 0 24px;
 	text-align: center;
+}
+
+/* Partie sur la page contact */
+.formulaire-contact {
+	display: flex;
+	gap: 40px;
+	margin-bottom: 40px;
+}
+
+.address {
+	display: flex;
+	gap: 10px;
+}
+
+.formulaire-contact div{
+	margin-bottom: 10px;
 }
