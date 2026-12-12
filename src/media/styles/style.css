@@ -1,4 +1,10 @@
 /* CSS */
+*,
+*::before,
+*::after {
+	box-sizing: border-box;
+}
+
 header {
 	background-color: black;
 	color: white;
@@ -32,11 +38,17 @@ ul {
 	font-weight: bold;
 }
 
-.header-nav a:hover{
+.header-nav a:active{
 	background-color: white;
 	color: black;
 	border: 2px solid black;
 }
+
+.header-nav a.active {
+	text-decoration: underline;
+}
+
+.header-nav li:hover,
 .header-nav #home:hover{
 	transform: scale(1.10);
 }
@@ -76,6 +88,17 @@ ul {
 	align-items: center;
 }
 
+.footer-brand {
+	display: flex;
+	flex-direction: column;
+	align-items: center;
+}
+
+.footer-brand p {
+	margin: 8px;
+	text-align: center;
+}
+
 .footer-nav li {
 	text-align: left;
 	padding: 10px;
@@ -104,33 +127,42 @@ ul {
 
 /* PARTIE POUR LE MAIN */
 /* Partie d'image de titre et texte de titre */
-.titre {
+.title {
 	position: relative;
 	text-align: left;
 	color: white;
 }
-.titre-content {
-	background-color: black;
+.title-content {
 	position: absolute;
 	bottom: 50%;
 	top: 50%;
 	left: 20px;
+	z-index: 2;
 }
-.titre-content h1 {
+
+.filter {
+	position: absolute;
+	inset: 0;
+	background: rgba(0, 0, 0, 0.5);
+	z-index: 1;
+}
+
+.title-content h1 {
 	font-size: 70px;
 }
-.titre-content p {
+.title-content p {
 	font-size: 20px;
 	margin-bottom: 20px;
 }
-.titre img {
+.title img {
+	display: block;
 	width: 100%;
 	height: 500px;
 	object-fit: cover;
 }
 
 
-/* Corp principale de la page */
+/* Corp principale de index */
 main {
 	margin-top: 40px;
 	margin-bottom: 40px;
@@ -175,9 +207,9 @@ main img {
 	text-align: left;
 }
 
-.bouton-contact a,
-.bouton-produits a,
-.bouton-contact a {
+.contact-button a,
+.products-button a,
+.contact-button a {
 	display: inline-block;
 	background-color: white;
 	color: black;
@@ -188,40 +220,56 @@ main img {
 	border-radius: 4px;
 }
 
-.bouton-commande a:hover,
-.bouton-contact a:hover,
-.bouton-produits a:hover {
+.contact-button a:hover,
+.products-button a:hover {
+	transform: scale(1.10);
+	
+}
+
+.order-button a:hover {
+	transform: scale(1.05);
+}
+
+.order-button a:active,
+.contact-button a:active,
+.products-button a:active {
 	background-color: black;
 	color: white;
 }
 
-.titre-auteur,
-.titre-produit {
+/* Page Auteur */
+
+.author-title,
+.product-title {
 	text-align: left;
 	padding-left: 30px;
 }
 
-.titre-auteur h1,
-.titre-produit h1 {
-	font-size: 2.5rem;
-}
-
-.auteur {
+.author {
 	display: flex;
 	flex-direction: column;
 	align-items: center;
 	gap: 20px;
+	border-radius: 8px;
+	background-color: lightgrey;
+	padding: 20px;
 }
 
-.auteur p {
+.author p {
+	text-align: justify;
 	max-width: 400px;
+	margin: 20px;
 }
 
-.auteur img {
-	border-radius: 4px;
+.author img {
+	margin-top: 20px;
+	width: 300px;
+	height: auto;
+	border-radius: 8px;
 }
 
-.produits {
+/* Page Produits */
+.products {
 	display: flex;
 	gap: 24px;
 	max-width: 1200px;
@@ -229,7 +277,7 @@ main img {
 	padding: 0 24px;	
 }
 
-.item-produit {
+.product-item {
 	display: flex;
 	flex-direction: column;
 	padding: 20px;
@@ -237,27 +285,23 @@ main img {
 	background-color: lightgray;
 }
 
-.item-produit img {
+.product-item img {
 	width: 100%;
 	height: 220px;
 	object-fit: cover;
 	border-radius: 4px;
 }
 
-.item-produit img:hover {
-	transform: scale(1.05);
-}
-
-.item-produit h2 {
+.product-item h2 {
 	font-size: 1.25rem;
 }
 
-.bouton-commande {
+.order-button {
 	margin-top: auto;
 	padding-top: 12px;
 }
 
-.bouton-commande a {
+.order-button a {
 	display: block;
 	padding: 12px;
 	border: 2px solid black;
@@ -277,10 +321,77 @@ main img {
 }
 
 /* Partie sur la page contact */
-.formulaire-contact {
+.contact-form {
 	display: flex;
+	flex-direction: column;
+	align-items: center;
 	gap: 40px;
+	background-color: lightgray;
 	margin-bottom: 40px;
+	border-radius: 8px;
+}
+
+h1{
+	font-size: 50px;
+}
+
+.contact-p {
+	text-align: justify;
+	max-width: 800px;
+	margin: 0 auto;
+}
+
+.contact-form form {
+	display: flex;
+	flex-direction: column;
+	gap: 20px;
+	width: 100%;
+	max-width: 400px;
+}
+
+.contact-form label {
+	font-weight: bold;
+}
+
+.submit-button {
+	display: flex;
+	justify-content: center;
+}
+
+.submit-button #submit {
+	background-color: white;
+	color: black;
+	border: 2px solid black;
+	padding: 10px 20px;
+	border-radius: 4px;
+	font-weight: bold;
+	cursor: pointer;
+}
+
+.submit-button #submit:active {
+	background-color: black;
+	color: white;
+	border: 2px solid white;
+}
+
+.submit-button #submit:hover {
+	transform: scale(1.05);
+}
+
+.contact-form textarea,
+.contact-form input{
+	border: 2px solid black;
+	border-radius: 4px;
+	padding: 10px;
+	width: 100%;
+}
+
+.contact-form form {
+	margin-top: 20px;
+}
+
+.contact-form img {
+	margin: 20px;
 }
 
 .address {
@@ -288,6 +399,8 @@ main img {
 	gap: 10px;
 }
 
-.formulaire-contact div{
+.contact-form div{
 	margin-bottom: 10px;
 }
+
+

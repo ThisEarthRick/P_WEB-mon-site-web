@@ -11,7 +11,7 @@
 			<div class="header-nav">
 				<ul>
 					<li class="item-header-nav">
-						<a id="home" href="."
+						<a id="home" href="index.html"
 							><img src="media\images\home-menu.png" alt="menu button"
 						/></a>
 					</li>
@@ -24,50 +24,53 @@
 					<li class="item-header-nav">
 						<a href="produits.html">Nos Produits</a>
 					</li>
-					<li class="item-header-nav"><a href="contact.html">Contact</a></li>
+					<li class="item-header-nav"><a href="contact.html" class="active">Contact</a></li>
 				</ul>
 			</div>
 		</header>
 		<main>
 			<h1>Contactez-nous</h1>
-			<div class="formulaire-contact">
+			<p class="contact-p">
+				Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua. Ut enim ad minim veniam, quis nostrud exercitation ullamco laboris nisi ut aliquip ex ea commodo consequat. Duis aute irure dolor in reprehenderit in voluptate velit esse cillum dolore eu fugiat nulla pariatur. Excepteur sint occaecat cupidatat non proident, sunt in culpa qui officia deserunt mollit anim id est laborum.
+			</p>
+			<div class="contact-form">
 				<form>
 					<div>
-						<label for="name">Nom</label> <br />
-						<input type="text" id="name" />
+						<label for="name">Nom*</label> <br />
+						<input type="text" id="name" required/>
 					</div>
 					<div>
-						<label for="forname">Prénom</label> <br />
-						<input type="text" id="forname" />
+						<label for="first-name">Prénom*</label> <br />
+						<input type="text" id="first-name" required/>
 					</div>
 					<div>
-						<label for="e-mail">E-mail</label> <br />
-						<input type="text" id="e-mail" />
+						<label for="e-mail">E-mail*</label> <br />
+						<input type="text" id="e-mail" required/>
 					</div>
 					<div>
-						<label for="address">Adresse</label> <br />
-						<input type="text" id="address" />
+						<label for="address">Adresse*</label> <br />
+						<input type="text" id="address" required/>
 					</div>
 					<div class="address">
 						<div>
-							<label for="npa">NPA</label> <br />
-							<input type="text" id="npa" />
+							<label for="postal-code">NPA*</label> <br />
+							<input type="text" id="postal-code" required/>
 						</div>
 						<div>
-							<label for="locality">Localité</label> <br />
-							<input type="text" id="locality" />
+							<label for="locality">Localité*</label> <br />
+							<input type="text" id="locality" required/>
 						</div>
 					</div>
 					<div>
 						<label for="message">Votre message</label> <br />
 						<textarea id="message" rows="4" cols="50"></textarea>
 					</div>
-					<div>
-						<input type="submit" value="Envoyer" />
+					<div class="submit-button">
+						<input id="submit" type="submit" value="Envoyer" />
 					</div>
 				</form>
 				<img
-					src="media/images/robot-agriculteur.jpg"
+					src="media/images/ai-in-sustainable-agriculture.jpg"
 					alt="image de drone"
 					width="500"
 				/>
@@ -75,11 +78,14 @@
 		</main>
 		<footer>
 			<div class="footer-nav">
-				<img
-					src="media/images/LogoAgroCorp.png"
-					alt="logo de l'entreprise"
-					width="200"
-				/>
+				<div class="footer-brand">
+					<img
+						src="media/images/LogoAgroCorp.png"
+						alt="logo de l'entreprise"
+						width="200"
+					/>
+					<p>© 2026 AgroCorp. Tous droits réservés.</p>
+				</div>
 				<ul>
 					<li><a href="contact.html">Contactez-nous</a></li>
 					<li><a href="auteur.html">Auteur</a></li>
